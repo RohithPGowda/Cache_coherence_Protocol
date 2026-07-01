@@ -1,0 +1,20 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/runner/transaction.sv
+/home/runner/sequence.sv
+/home/runner/sequencer.sv
+/home/runner/driver.sv
+/home/runner/monitor.sv
+/home/runner/scoreboard.sv
+/home/runner/coverage.sv
+/home/runner/agent.sv
+/home/runner/environment.sv
+/home/runner/bus_if.sv
+/home/runner/test.sv
+/home/runner/tb_top.sv
+/home/runner/12_dram_model.v
+/xcelium25.03/tools.lnx86/methodology/UVM/CDNS-1.2/sv/src/uvm_macros.svh
+/home/runner/design.sv
+/home/runner/testbench.sv

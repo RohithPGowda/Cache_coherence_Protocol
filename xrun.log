@@ -1,0 +1,2337 @@
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun	25.03-s001: Started on Jul 01, 2026 at 14:02:06 EDT
+xrun
+	-Q
+	-unbuffered
+	-timescale 1ns/1ns
+	-sysv
+	-access +rw
+	-f coherence.f
+		transaction.sv
+		sequence.sv
+		sequencer.sv
+		driver.sv
+		monitor.sv
+		scoreboard.sv
+		coverage.sv
+		agent.sv
+		environment.sv
+		bus_if.sv
+		test.sv
+		tb_top.sv
+		12_dram_model.v
+	-coverage all
+	-covoverwrite
+	-uvmnocdnsextra
+	-uvmhome /xcelium25.03/tools//methodology/UVM/CDNS-1.2/sv
+	/xcelium25.03/tools//methodology/UVM/CDNS-1.2/sv/src/uvm_macros.svh
+	design.sv
+	testbench.sv
+        `uvm_info("SEQ", "=== CROSS-PROTOCOL: MOESI↔ACE mapping ===", UVM_LOW)
+                                                   |
+xmvlog: *W,NONPRT (sequence.sv,806|51): non-printable character (0xe2) ignored.
+        `uvm_info("SEQ", "=== CROSS-PROTOCOL: MOESI↔ACE mapping ===", UVM_LOW)
+                                                    |
+xmvlog: *W,NONPRT (sequence.sv,806|52): non-printable character (0x86) ignored.
+        `uvm_info("SEQ", "=== CROSS-PROTOCOL: MOESI↔ACE mapping ===", UVM_LOW)
+                                                     |
+xmvlog: *W,NONPRT (sequence.sv,806|53): non-printable character (0x94) ignored.
+module decoder (
+             |
+xmvlog: *W,RECOME (./03_decoder.v,16|13): recompiling design unit worklib.decoder:v.
+	First compiled from line 16 of 03_decoder.v.
+module regfile (
+             |
+xmvlog: *W,RECOME (./04_regfile.v,12|13): recompiling design unit worklib.regfile:v.
+	First compiled from line 12 of 04_regfile.v.
+module alu_control (
+                 |
+xmvlog: *W,RECOME (./05_alu.v,16|17): recompiling design unit worklib.alu_control:v.
+	First compiled from line 16 of 05_alu.v.
+module alu (
+         |
+xmvlog: *W,RECOME (./05_alu.v,70|9): recompiling design unit worklib.alu:v.
+	First compiled from line 70 of 05_alu.v.
+module control_unit (
+                  |
+xmvlog: *W,RECOME (./06_control_unit.v,17|18): recompiling design unit worklib.control_unit:v.
+	First compiled from line 17 of 06_control_unit.v.
+                pending_tx[a].pop_front();
+                                      |
+xmvlog: *W,FUNTSK (scoreboard.sv,104|38): function called as a task without void'().
+                pending_tx[a].pop_front();
+                                      |
+xmvlog: *W,FUNTSK (coverage.sv,464|38): function called as a task without void'().
+	Top level design units:
+		uvm_pkg
+		$unit_0x701b555f
+		tb_top
+xmelab: *W,COVFDP: FSM description matching across instance of a module for "COVFDM" warning has been moved from elaboration to simulation dumping. To restore old matching behavior, use "set_backward_compat -COVFDM_during_elab". Also, it is recommended to use set_parameterized_module_coverage CCF command to avoid coverage loss due to FSM description difference across instances of a module.
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+    reg [31:0] regs [0:31];
+                  |
+xmelab: *W,COVMDD (./04_regfile.v,23|18): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+    integer i;
+            |
+xmelab: *W,COVUTA (./04_regfile.v,26|12): Toggle coverage is not supported for SystemVerilog integer, real array, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 56): Bin value '2' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_bus_op .cp_op.busRdX' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 57): Bin value '4' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_bus_op .cp_op.busUpgr' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 188): Bin value '2' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_snoop .cp_op.busRdX' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 189): Bin value '4' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_snoop .cp_op.busUpgr' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 208): Bin value '2' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_supply .cp_op.busRdX' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 209): Bin value '4' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_supply .cp_op.busUpgr' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 241): Bin value '2' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_cross_op_addr .cp_op.busRdX' is not within the possible values that coverpoint can store and will be ignored.
+xmelab: *W,OBINVE: (File: ./coverage.sv, Line : 242): Bin value '4' of bin 'worklib.$unit_0x701b555f::bus_coverage::\cg_cross_op_addr .cp_op.busUpgr' is not within the possible values that coverpoint can store and will be ignored.
+Loading snapshot worklib.tb_top:sv .................... Done
+SVSEED default: 1
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> source /xcelium25.03/tools//methodology/UVM/CDNS-1.2/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(412) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+CDNS-UVM-1.2 (25.03-s001)
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test base_test...
+UVM_INFO scoreboard.sv(48) @ 0: uvm_test_top.env.sb [SB_CFG] Protocol Mode = 2
+UVM_INFO scoreboard.sv(51) @ 0: uvm_test_top.env.sb [SB_CFG] Tracking MOESI + ACE simultaneously
+UVM_INFO test.sv(72) @ 100000: uvm_test_top [TEST] === CR-1: Rapid State Cycling (constrained-random) ===
+UVM_INFO sequence.sv(862) @ 100000: uvm_test_top.env.agent.sqr@@s [SEQ] === RAPID STATE CYCLING: Fast transitions ===
+UVM_INFO scoreboard.sv(62) @ 115000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 115000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 285000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 285000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=E C1=I [tx#1]
+UVM_INFO scoreboard.sv(251) @ 285000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UC C1=I_ACE [tx#1]
+UVM_INFO scoreboard.sv(110) @ 285000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 295000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 295000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 335000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 335000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#2]
+UVM_INFO scoreboard.sv(251) @ 335000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#2]
+UVM_INFO scoreboard.sv(110) @ 335000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 345000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 345000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 485000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 485000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=M C1=I [tx#3]
+UVM_INFO scoreboard.sv(251) @ 485000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UD C1=I_ACE [tx#3]
+UVM_INFO scoreboard.sv(110) @ 485000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 495000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 495000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 535000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 535000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#4]
+UVM_INFO scoreboard.sv(251) @ 535000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#4]
+UVM_INFO scoreboard.sv(110) @ 535000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 545000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 585000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 585000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=M C1=I [tx#5]
+UVM_INFO scoreboard.sv(251) @ 585000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UD C1=I_ACE [tx#5]
+UVM_INFO scoreboard.sv(110) @ 585000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=595000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 595000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 595000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 635000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 635000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#6]
+UVM_INFO scoreboard.sv(251) @ 635000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#6]
+UVM_INFO scoreboard.sv(110) @ 635000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 735000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 735000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0002 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 905000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=I C1=E [tx#7]
+UVM_INFO scoreboard.sv(251) @ 905000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=I_ACE C1=UC [tx#7]
+UVM_INFO scoreboard.sv(110) @ 905000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+[PHANTOM] t=985000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 985000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 985000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 995000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 995000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=I C1=S [tx#8]
+UVM_INFO scoreboard.sv(251) @ 995000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=I_ACE C1=SC [tx#8]
+UVM_INFO scoreboard.sv(110) @ 995000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=1045000 line=64 switching to ACE (wr=10 sh=0)
+UVM_INFO test.sv(79) @ 1395000: uvm_test_top [TEST] === CR-2: BusRdX-Heavy Constrained Random (30 TX) ===
+UVM_INFO sequence.sv(521) @ 1395000: uvm_test_top.env.agent.sqr@@s [SEQ] === UPGRADE STRESS: BusRdX-heavy 30 TX ===
+[PHANTOM] t=1445000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1445000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=1
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 1445000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 1515000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 1515000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=M C1=I [tx#9]
+UVM_INFO scoreboard.sv(251) @ 1515000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UD C1=I_ACE [tx#9]
+UVM_INFO scoreboard.sv(110) @ 1515000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=1535000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1535000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 1535000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 1545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 1545000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=M C1=I [tx#10]
+UVM_INFO scoreboard.sv(251) @ 1545000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UD C1=I_ACE [tx#10]
+UVM_INFO scoreboard.sv(110) @ 1545000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=1565000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1565000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=1595000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1595000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 1765000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 1785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=1805000 line=64 switching to ACE (wr=10 sh=0)
+[PHANTOM] t=1815000 line=64 switching to ACE (wr=15 sh=0)
+UVM_INFO scoreboard.sv(62) @ 1815000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=1905000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 1905000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 1975000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0002 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 1975000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=E C1=E [tx#11]
+UVM_INFO scoreboard.sv(251) @ 1975000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=UC C1=UC [tx#11]
+UVM_INFO scoreboard.sv(110) @ 1975000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 1975000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0002 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=1985000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 1985000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 1985000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 1995000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 1995000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=E C1=S [tx#12]
+UVM_INFO scoreboard.sv(251) @ 1995000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=UC C1=SC [tx#12]
+UVM_INFO scoreboard.sv(110) @ 1995000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+[PHANTOM] t=2125000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2125000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 2125000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 2135000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 2135000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=I [tx#13]
+UVM_INFO scoreboard.sv(251) @ 2135000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=I_ACE [tx#13]
+UVM_INFO scoreboard.sv(110) @ 2135000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=2245000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2245000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=2335000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2335000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 2335000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 2345000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 2345000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=I [tx#14]
+UVM_INFO scoreboard.sv(251) @ 2345000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=I_ACE [tx#14]
+UVM_INFO scoreboard.sv(110) @ 2345000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=2435000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 2435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=2545000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 2545000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 2555000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 2555000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=I [tx#15]
+UVM_INFO scoreboard.sv(251) @ 2555000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=I_ACE [tx#15]
+UVM_INFO scoreboard.sv(110) @ 2555000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=2625000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2625000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 2625000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO test.sv(86) @ 2695000: uvm_test_top [TEST] === CR-3: Wide Address Constrained Random (40 TX) ===
+UVM_INFO sequence.sv(548) @ 2695000: uvm_test_top.env.agent.sqr@@s [SEQ] === WIDE STRESS: 40 TX across 16 addresses ===
+[PHANTOM] t=2715000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2715000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=2775000 line=2 switching to ACE (wr=10 sh=0)
+UVM_INFO scoreboard.sv(62) @ 2785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=2795000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2795000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 2795000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 2835000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 2835000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=E [tx#16]
+UVM_INFO scoreboard.sv(251) @ 2835000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=UC [tx#16]
+UVM_INFO scoreboard.sv(110) @ 2835000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 2835000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=2905000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 2905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 2975000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 2995000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 2995000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 3025000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 3025000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=I [tx#17]
+UVM_INFO scoreboard.sv(251) @ 3025000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=I_ACE [tx#17]
+UVM_INFO scoreboard.sv(110) @ 3025000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=3035000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 3035000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 3075000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=3095000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 3095000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=3105000 line=64 switching to ACE (wr=15 sh=1)
+UVM_INFO scoreboard.sv(62) @ 3105000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x9a5e4e34 valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=3175000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 3175000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 3175000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 3185000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 3185000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=M C1=I [tx#18]
+UVM_INFO scoreboard.sv(251) @ 3185000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=UD C1=I_ACE [tx#18]
+UVM_INFO scoreboard.sv(110) @ 3185000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+[PHANTOM] t=3225000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 3225000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 3225000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 3295000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 3295000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=E C1=I [tx#19]
+UVM_INFO scoreboard.sv(251) @ 3295000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UC C1=I_ACE [tx#19]
+UVM_INFO scoreboard.sv(110) @ 3295000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=3435000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 3435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 3435000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 3505000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0002 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 3505000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=E C1=I [tx#20]
+UVM_INFO scoreboard.sv(251) @ 3505000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=UC C1=I_ACE [tx#20]
+UVM_INFO scoreboard.sv(110) @ 3505000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+UVM_INFO test.sv(93) @ 4095000: uvm_test_top [TEST] === CR-4: Baseline Random Mix (20 TX) ===
+UVM_INFO sequence.sv(192) @ 4095000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+UVM_INFO scoreboard.sv(62) @ 4125000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 4195000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 4235000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4235000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 4245000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4245000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=M C1=I [tx#21]
+UVM_INFO scoreboard.sv(251) @ 4245000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UD C1=I_ACE [tx#21]
+UVM_INFO scoreboard.sv(110) @ 4245000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=4255000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4255000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4255000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 4265000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4265000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=I C1=M [tx#22]
+UVM_INFO scoreboard.sv(251) @ 4265000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=I_ACE C1=UD [tx#22]
+UVM_INFO scoreboard.sv(110) @ 4265000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+[PHANTOM] t=4275000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4275000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 4285000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=4305000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4305000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 4315000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=4325000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4325000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4325000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=1 depth=1
+[PHANTOM] t=4345000 line=64 switching to ACE (wr=15 sh=0)
+UVM_INFO scoreboard.sv(62) @ 4395000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4395000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=I C1=M [tx#23]
+UVM_INFO scoreboard.sv(251) @ 4395000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=I_ACE C1=UD [tx#23]
+UVM_INFO scoreboard.sv(110) @ 4395000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 4405000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4405000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 4445000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4445000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=E C1=E [tx#24]
+UVM_INFO scoreboard.sv(251) @ 4445000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UC C1=UC [tx#24]
+UVM_INFO scoreboard.sv(110) @ 4445000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=4495000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4495000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4495000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 4505000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4505000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=E C1=S [tx#25]
+UVM_INFO scoreboard.sv(251) @ 4505000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UC C1=SC [tx#25]
+UVM_INFO scoreboard.sv(110) @ 4505000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=4545000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4545000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 4615000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4615000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=I C1=E [tx#26]
+UVM_INFO scoreboard.sv(251) @ 4615000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=I_ACE C1=UC [tx#26]
+UVM_INFO scoreboard.sv(110) @ 4615000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=4665000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4665000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4665000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+[PHANTOM] t=4685000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4685000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4685000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=2
+UVM_INFO scoreboard.sv(62) @ 4695000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4695000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=I [tx#27]
+UVM_INFO scoreboard.sv(251) @ 4695000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=I_ACE [tx#27]
+UVM_INFO scoreboard.sv(110) @ 4695000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=1)
+UVM_INFO scoreboard.sv(62) @ 4695000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4695000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=S C1=I [tx#28]
+UVM_INFO scoreboard.sv(251) @ 4695000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=SC C1=I_ACE [tx#28]
+UVM_INFO scoreboard.sv(110) @ 4695000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=4755000 line=2 switching to ACE (wr=10 sh=0)
+[PHANTOM] t=4785000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4785000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 4795000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4795000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=E C1=S [tx#29]
+UVM_INFO scoreboard.sv(251) @ 4795000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UC C1=SC [tx#29]
+UVM_INFO scoreboard.sv(110) @ 4795000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=4835000 line=2 switching to ACE (wr=10 sh=0)
+[PHANTOM] t=4835000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4835000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=4885000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4885000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4885000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+[PHANTOM] t=4905000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 4905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 4905000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=2
+UVM_INFO scoreboard.sv(62) @ 4915000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4915000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=I [tx#30]
+UVM_INFO scoreboard.sv(251) @ 4915000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=I_ACE [tx#30]
+UVM_INFO scoreboard.sv(110) @ 4915000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=1)
+UVM_INFO scoreboard.sv(62) @ 4915000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 4915000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=S C1=I [tx#31]
+UVM_INFO scoreboard.sv(251) @ 4915000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=SC C1=I_ACE [tx#31]
+UVM_INFO scoreboard.sv(110) @ 4915000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=5005000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5005000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5005000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 5015000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5015000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=E C1=S [tx#32]
+UVM_INFO scoreboard.sv(251) @ 5015000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UC C1=SC [tx#32]
+UVM_INFO scoreboard.sv(110) @ 5015000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 5015000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=5055000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5055000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=5105000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5105000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5105000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+[PHANTOM] t=5125000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5125000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5125000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=2
+UVM_INFO scoreboard.sv(62) @ 5135000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5135000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=I [tx#33]
+UVM_INFO scoreboard.sv(251) @ 5135000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=I_ACE [tx#33]
+UVM_INFO scoreboard.sv(110) @ 5135000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=1)
+UVM_INFO scoreboard.sv(62) @ 5135000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5135000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=S C1=I [tx#34]
+UVM_INFO scoreboard.sv(251) @ 5135000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=SC C1=I_ACE [tx#34]
+UVM_INFO scoreboard.sv(110) @ 5135000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=5225000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5225000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5225000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 5235000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5235000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=E C1=S [tx#35]
+UVM_INFO scoreboard.sv(251) @ 5235000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UC C1=SC [tx#35]
+UVM_INFO scoreboard.sv(110) @ 5235000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 5235000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=5275000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5275000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO test.sv(104) @ 5295000: uvm_test_top [TEST] === D-1: Read Miss (I->E) ===
+UVM_INFO sequence.sv(20) @ 5295000: uvm_test_top.env.agent.sqr@@s [SEQ] === READ MISS: I->E ===
+[PHANTOM] t=5325000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5325000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5325000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 5335000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5335000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=I [tx#36]
+UVM_INFO scoreboard.sv(251) @ 5335000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=I_ACE [tx#36]
+UVM_INFO scoreboard.sv(110) @ 5335000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=5355000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5355000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=5465000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5465000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5465000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 5535000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_ERROR scoreboard.sv(159) @ 5535000: uvm_test_top.env.sb [MOESI_ERR] Modified not exclusive
+UVM_INFO scoreboard.sv(176) @ 5535000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=M C1=E [tx#37]
+UVM_ERROR scoreboard.sv(234) @ 5535000: uvm_test_top.env.sb [ACE_ERR] UD not exclusive
+UVM_INFO scoreboard.sv(251) @ 5535000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UD C1=UC [tx#37]
+UVM_INFO scoreboard.sv(110) @ 5535000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 5535000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=5545000 line=1 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 5545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 5545000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 5585000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 5585000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=E C1=E [tx#38]
+UVM_INFO scoreboard.sv(251) @ 5585000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=UC C1=UC [tx#38]
+UVM_INFO scoreboard.sv(110) @ 5585000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 5585000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000004
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0001 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO test.sv(111) @ 5815000: uvm_test_top [TEST] === D-2: Write Miss (I->M) ===
+UVM_INFO sequence.sv(55) @ 5815000: uvm_test_top.env.agent.sqr@@s [SEQ] === WRITE MISS: I->M ===
+UVM_INFO test.sv(118) @ 6335000: uvm_test_top [TEST] === D-3: MOESI Owned (M->O) ===
+UVM_INFO sequence.sv(86) @ 6335000: uvm_test_top.env.agent.sqr@@s [SEQ] === MOESI OWNED: M->O ===
+UVM_INFO test.sv(125) @ 6855000: uvm_test_top [TEST] === D-4: Upgrade (S->M via BusRdX) ===
+UVM_INFO sequence.sv(112) @ 6855000: uvm_test_top.env.agent.sqr@@s [SEQ] === UPGRADE: S->M via BusRdX ===
+UVM_INFO test.sv(132) @ 7385000: uvm_test_top [TEST] === D-5: Shared Read (I->S) ===
+UVM_INFO sequence.sv(143) @ 7385000: uvm_test_top.env.agent.sqr@@s [SEQ] === SHARED READ: I->S ===
+UVM_INFO test.sv(139) @ 7905000: uvm_test_top [TEST] === D-6: ACE Trigger (write_cnt > WRITE_HIGH) ===
+UVM_INFO sequence.sv(168) @ 7905000: uvm_test_top.env.agent.sqr@@s [SEQ] === ACE TRIGGER: write_cnt > WRITE_HIGH ===
+[PHANTOM] t=8005000 line=0 switching to ACE (wr=10 sh=0)
+UVM_INFO test.sv(146) @ 8525000: uvm_test_top [TEST] === D-7: Exclusive-to-Modified (E->M) ===
+UVM_INFO sequence.sv(249) @ 8525000: uvm_test_top.env.agent.sqr@@s [SEQ] === EXCLUSIVE TO MODIFIED: E->M ===
+UVM_INFO test.sv(153) @ 9045000: uvm_test_top [TEST] === D-8: Owned Upgrade (O->M via BusRdX) ===
+UVM_INFO sequence.sv(283) @ 9045000: uvm_test_top.env.agent.sqr@@s [SEQ] === OWNED UPGRADE: O->M via BusRdX ===
+[PHANTOM] t=9065000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 9065000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 9135000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=9245000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 9245000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 9245000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 9315000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 9315000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#39]
+UVM_INFO scoreboard.sv(251) @ 9315000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#39]
+UVM_INFO scoreboard.sv(110) @ 9315000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 9435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 9435000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 9505000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 9505000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#40]
+UVM_INFO scoreboard.sv(251) @ 9505000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#40]
+UVM_INFO scoreboard.sv(110) @ 9505000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=9515000 line=64 switching to ACE (wr=15 sh=0)
+UVM_INFO test.sv(160) @ 9575000: uvm_test_top [TEST] === D-9: C1 Symmetric Upgrade (S->M core1) ===
+UVM_INFO sequence.sv(323) @ 9575000: uvm_test_top.env.agent.sqr@@s [SEQ] === C1 UPGRADE: S->M via BusRdX (core 1) ===
+UVM_INFO scoreboard.sv(62) @ 9605000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 9605000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 9675000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 9675000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=I C1=M [tx#41]
+UVM_INFO scoreboard.sv(251) @ 9675000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=I_ACE C1=UD [tx#41]
+UVM_INFO scoreboard.sv(110) @ 9675000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(167) @ 10105000: uvm_test_top [TEST] === D-10: WAR Hazard ===
+UVM_INFO sequence.sv(364) @ 10105000: uvm_test_top.env.agent.sqr@@s [SEQ] === WAR HAZARD: peer steals M from shared ===
+[PHANTOM] t=10135000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10135000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 10135000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x4 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 10145000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 10145000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x4 C0=I C1=M [tx#42]
+UVM_INFO scoreboard.sv(251) @ 10145000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x4 C0=I_ACE C1=UD [tx#42]
+UVM_INFO scoreboard.sv(110) @ 10145000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x4 (remaining=0)
+[PHANTOM] t=10295000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10295000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=10315000 line=64 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=10325000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10325000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 10325000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 10335000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 10335000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=I C1=S [tx#43]
+UVM_INFO scoreboard.sv(251) @ 10335000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=I_ACE C1=SC [tx#43]
+UVM_INFO scoreboard.sv(110) @ 10335000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=10485000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10485000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 10485000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=10535000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10535000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 10535000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 10545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 10545000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=I C1=S [tx#44]
+UVM_INFO scoreboard.sv(251) @ 10545000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=I_ACE C1=SC [tx#44]
+UVM_INFO scoreboard.sv(110) @ 10545000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(174) @ 10635000: uvm_test_top [TEST] === D-11: M Ping-Pong ===
+UVM_INFO sequence.sv(401) @ 10635000: uvm_test_top.env.agent.sqr@@s [SEQ] === PING-PONG: alternating M ownership (6 rounds) ===
+[PHANTOM] t=10665000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10665000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 10735000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=10745000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10745000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 10785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 10785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=10795000 line=64 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=10815000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10815000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 10815000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 10835000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 10835000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=I C1=M [tx#45]
+UVM_INFO scoreboard.sv(251) @ 10835000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=I_ACE C1=UD [tx#45]
+UVM_INFO scoreboard.sv(110) @ 10835000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=10845000 line=64 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=10905000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 10905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 10905000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x100 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 10975000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0040 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 10975000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x100 C0=M C1=I [tx#46]
+UVM_INFO scoreboard.sv(251) @ 10975000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x100 C0=UD C1=I_ACE [tx#46]
+UVM_INFO scoreboard.sv(110) @ 10975000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x100 (remaining=0)
+[PHANTOM] t=10985000 line=64 switching to ACE (wr=15 sh=0)
+UVM_INFO test.sv(181) @ 11255000: uvm_test_top [TEST] === D-12: Multi-Address Interleave ===
+UVM_INFO sequence.sv(434) @ 11255000: uvm_test_top.env.agent.sqr@@s [SEQ] === MULTI-ADDR: 6 independent addresses ===
+[PHANTOM] t=11295000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11295000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 11305000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=11355000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11355000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 11365000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=11405000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11405000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=11445000 line=64 switching to ACE (wr=15 sh=0)
+UVM_INFO scoreboard.sv(62) @ 11475000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=11545000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11545000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 11545000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+[PHANTOM] t=11555000 line=2 switching to ACE (wr=14 sh=0)
+UVM_INFO scoreboard.sv(62) @ 11555000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 11555000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=M C1=I [tx#47]
+UVM_INFO scoreboard.sv(251) @ 11555000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UD C1=I_ACE [tx#47]
+UVM_INFO scoreboard.sv(110) @ 11555000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=11735000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11735000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 11735000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 11745000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 11745000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=I [tx#48]
+UVM_INFO scoreboard.sv(251) @ 11745000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=I_ACE [tx#48]
+UVM_INFO scoreboard.sv(110) @ 11745000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(188) @ 11935000: uvm_test_top [TEST] === D-13: ACE Threshold Boundary ===
+UVM_INFO sequence.sv(482) @ 11935000: uvm_test_top.env.agent.sqr@@s [SEQ] === ACE BOUNDARY: WRITE_HIGH edge then read ===
+[PHANTOM] t=11965000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 11965000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 11965000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 12035000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 12035000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=M C1=I [tx#49]
+UVM_INFO scoreboard.sv(251) @ 12035000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UD C1=I_ACE [tx#49]
+UVM_INFO scoreboard.sv(110) @ 12035000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=12065000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12065000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 12075000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=12245000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12245000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=12275000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12275000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 12275000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 12285000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 12285000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#50]
+UVM_INFO scoreboard.sv(251) @ 12285000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#50]
+UVM_INFO scoreboard.sv(110) @ 12285000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=12435000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 12435000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=12485000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12485000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 12485000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 12495000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 12495000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#51]
+UVM_INFO scoreboard.sv(251) @ 12495000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#51]
+UVM_INFO scoreboard.sv(110) @ 12495000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(195) @ 12555000: uvm_test_top [TEST] === D-14: E->S Transition ===
+UVM_INFO sequence.sv(579) @ 12555000: uvm_test_top.env.agent.sqr@@s [SEQ] === E->S: Exclusive to Shared ===
+[PHANTOM] t=12625000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12625000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 12625000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=12695000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12695000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 12695000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 12705000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 12705000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#52]
+UVM_INFO scoreboard.sv(251) @ 12705000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#52]
+UVM_INFO scoreboard.sv(110) @ 12705000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=12815000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12815000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 12815000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=12905000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 12905000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 12905000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 12915000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 12915000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#53]
+UVM_INFO scoreboard.sv(251) @ 12915000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#53]
+UVM_INFO scoreboard.sv(110) @ 12915000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=13005000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 13005000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 13005000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+UVM_INFO test.sv(202) @ 13075000: uvm_test_top [TEST] === D-15: E->I Invalidation ===
+UVM_INFO sequence.sv(608) @ 13075000: uvm_test_top.env.agent.sqr@@s [SEQ] === E->I: Exclusive to Invalid ===
+[PHANTOM] t=13115000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 13115000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 13115000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 13125000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 13125000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#54]
+UVM_INFO scoreboard.sv(251) @ 13125000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#54]
+UVM_INFO scoreboard.sv(110) @ 13125000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=13145000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 13145000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 13145000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=1 depth=1
+UVM_INFO scoreboard.sv(62) @ 13155000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 13155000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=O C1=S [tx#55]
+UVM_INFO scoreboard.sv(251) @ 13155000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SD C1=SC [tx#55]
+UVM_INFO scoreboard.sv(110) @ 13155000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(209) @ 13595000: uvm_test_top [TEST] === D-16: O->S/O Shared Read ===
+UVM_INFO sequence.sv(637) @ 13595000: uvm_test_top.env.agent.sqr@@s [SEQ] === O->S/O: Owned remains owner or becomes shared ===
+UVM_INFO test.sv(216) @ 14125000: uvm_test_top [TEST] === D-17: O->I Invalidation ===
+UVM_INFO sequence.sv(673) @ 14125000: uvm_test_top.env.agent.sqr@@s [SEQ] === O->I: Owned to Invalid via upgrade ===
+UVM_INFO test.sv(223) @ 14655000: uvm_test_top [TEST] === D-18: M Ownership Transfer ===
+UVM_INFO sequence.sv(709) @ 14655000: uvm_test_top.env.agent.sqr@@s [SEQ] === M->S: Modified becomes Shared ===
+UVM_INFO test.sv(230) @ 15195000: uvm_test_top [TEST] === D-19: ACE State Coverage ===
+UVM_INFO sequence.sv(751) @ 15195000: uvm_test_top.env.agent.sqr@@s [SEQ] === ACE STATE COVERAGE: UC/SC/SD/UD transitions ===
+UVM_INFO test.sv(237) @ 15755000: uvm_test_top [TEST] === D-20: Cross-Protocol Verification ===
+UVM_INFO sequence.sv(806) @ 15755000: uvm_test_top.env.agent.sqr@@s [SEQ] === CROSS-PROTOCOL: MOESIACE mapping ===
+UVM_INFO test.sv(244) @ 16315000: uvm_test_top [TEST] === D-21: Transition Closure ===
+UVM_INFO sequence.sv(889) @ 16315000: uvm_test_top.env.agent.sqr@@s [SEQ] === TRANSITION CLOSURE: directed bin-hitting sequence ===
+[PHANTOM] t=16395000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 16395000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=16585000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 16585000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 16585000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 16595000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 16595000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=M C1=I [tx#56]
+UVM_INFO scoreboard.sv(251) @ 16595000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=UD C1=I_ACE [tx#56]
+UVM_INFO scoreboard.sv(110) @ 16595000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+UVM_INFO scoreboard.sv(62) @ 16595000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=16745000 line=2 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=16775000 line=2 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 16775000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 16775000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x8 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 16785000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000008
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 16785000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x8 C0=S C1=I [tx#57]
+UVM_INFO scoreboard.sv(251) @ 16785000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x8 C0=SC C1=I_ACE [tx#57]
+UVM_INFO scoreboard.sv(110) @ 16785000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x8 (remaining=0)
+[PHANTOM] t=16795000 line=2 switching to ACE (wr=14 sh=0)
+[PHANTOM] t=16935000 line=2 switching to ACE (wr=15 sh=0)
+UVM_INFO test.sv(251) @ 16965000: uvm_test_top [TEST] === D-22: Transition Closure Repeat ===
+UVM_INFO sequence.sv(889) @ 16965000: uvm_test_top.env.agent.sqr@@s [SEQ] === TRANSITION CLOSURE: directed bin-hitting sequence ===
+UVM_INFO test.sv(262) @ 17615000: uvm_test_top [TEST] === S-1: Wide Stress Repeat (40 TX) ===
+UVM_INFO sequence.sv(548) @ 17615000: uvm_test_top.env.agent.sqr@@s [SEQ] === WIDE STRESS: 40 TX across 16 addresses ===
+[PHANTOM] t=17675000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 17675000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 17685000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 17685000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000008
+ SUPPLY: valid=1 data=0x000000ab
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=17695000 line=64 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=17705000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 17705000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 17715000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000008
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+[PHANTOM] t=17775000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 17775000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 17845000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000004
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=17885000 line=64 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 17885000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+[PHANTOM] t=17975000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 17975000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 17975000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 17985000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 17985000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=S [tx#58]
+UVM_INFO scoreboard.sv(251) @ 17985000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=SC [tx#58]
+UVM_INFO scoreboard.sv(110) @ 17985000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+[PHANTOM] t=18015000 line=64 switching to ACE (wr=15 sh=0)
+[PHANTOM] t=18165000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 18165000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=1 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 18165000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 18175000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x73df149d valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 18175000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=S C1=S [tx#59]
+UVM_INFO scoreboard.sv(251) @ 18175000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=SC C1=SC [tx#59]
+UVM_INFO scoreboard.sv(110) @ 18175000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO test.sv(269) @ 19015000: uvm_test_top [TEST] === S-2: Extended IMEM-driven stress window ===
+UVM_INFO test.sv(272) @ 69015000: uvm_test_top [TEST] === S-3: Final Stress (5x20 TX) ===
+UVM_INFO sequence.sv(192) @ 69015000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+[PHANTOM] t=69065000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 69065000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(62) @ 69065000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=1 addr=0x00000100
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=1 addr=0x00000100
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0xcafe0000 valid=1 shared=0
+ grant=0 busy=1
+
+[PHANTOM] t=69315000 line=0 MOESI forced (snoop hit, sh=0)
+UVM_INFO scoreboard.sv(62) @ 69315000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=1 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x00000000 valid=0 shared=0
+ grant=1 busy=1
+
+UVM_INFO scoreboard.sv(76) @ 69315000: uvm_test_top.env.sb [SB_FLOW] START TX addr=0x0 core=0 depth=1
+UVM_INFO scoreboard.sv(62) @ 69325000: uvm_test_top.env.sb [TX] 
+[BUS TX]
+ core=0 addr=0x00000000
+ REQ: Rd=0 RdX=0 Upgr=0
+ SNOOP: request=1 inval=0 addr=0x00000000
+ SUPPLY: valid=0 data=0x00000000
+ RESP: data=0x000000ab valid=1 shared=1
+ grant=0 busy=1
+
+UVM_INFO scoreboard.sv(176) @ 69325000: uvm_test_top.env.sb [MOESI_STATE] ADDR=0x0 C0=M C1=I [tx#60]
+UVM_INFO scoreboard.sv(251) @ 69325000: uvm_test_top.env.sb [ACE_STATE] ADDR=0x0 C0=UD C1=I_ACE [tx#60]
+UVM_INFO scoreboard.sv(110) @ 69325000: uvm_test_top.env.sb [SB_FLOW] END TX addr=0x0 (remaining=0)
+UVM_INFO sequence.sv(192) @ 69715000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+UVM_INFO sequence.sv(192) @ 70415000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+UVM_INFO sequence.sv(192) @ 71115000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+[PHANTOM] t=71295000 line=8 switching to ACE (wr=10 sh=0)
+UVM_INFO sequence.sv(192) @ 71815000: uvm_test_top.env.agent.sqr@@s [SEQ] === STRESS: 20 random TX on 0x00-0x3C (read/write mix) ===
+UVM_INFO test.sv(279) @ 72515000: uvm_test_top [TEST] === S-4: Final BusRdX-Heavy Stress (30 TX) ===
+UVM_INFO sequence.sv(521) @ 72515000: uvm_test_top.env.agent.sqr@@s [SEQ] === UPGRADE STRESS: BusRdX-heavy 30 TX ===
+UVM_INFO test.sv(286) @ 73815000: uvm_test_top [TEST] All sequences complete
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_objection.svh(1271) @ 73815000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO coverage.sv(496) @ 73815000: uvm_test_top.env.cov [COV] ============================================
+UVM_INFO coverage.sv(497) @ 73815000: uvm_test_top.env.cov [COV]    FUNCTIONAL COVERAGE SUMMARY
+UVM_INFO coverage.sv(498) @ 73815000: uvm_test_top.env.cov [COV] ============================================
+UVM_INFO coverage.sv(499) @ 73815000: uvm_test_top.env.cov [COV]   cg_bus_op        : 100.00%
+UVM_INFO coverage.sv(500) @ 73815000: uvm_test_top.env.cov [COV]   cg_moesi_state   : 80.00%
+UVM_INFO coverage.sv(501) @ 73815000: uvm_test_top.env.cov [COV]   cg_ace_state     : 80.00%
+UVM_INFO coverage.sv(502) @ 73815000: uvm_test_top.env.cov [COV]   cg_moesi_trans   : 58.33%
+UVM_INFO coverage.sv(503) @ 73815000: uvm_test_top.env.cov [COV]   cg_ace_trans     : 58.33%
+UVM_INFO coverage.sv(504) @ 73815000: uvm_test_top.env.cov [COV]   cg_snoop         : 70.00%
+UVM_INFO coverage.sv(505) @ 73815000: uvm_test_top.env.cov [COV]   cg_supply        : 100.00%
+UVM_INFO coverage.sv(506) @ 73815000: uvm_test_top.env.cov [COV]   cg_shared        : 100.00%
+UVM_INFO coverage.sv(507) @ 73815000: uvm_test_top.env.cov [COV]   cg_cross_op_addr : 50.00%
+UVM_INFO coverage.sv(508) @ 73815000: uvm_test_top.env.cov [COV]   cg_cross_proto   : 44.00%
+UVM_INFO coverage.sv(509) @ 73815000: uvm_test_top.env.cov [COV] --------------------------------------------
+UVM_INFO coverage.sv(510) @ 73815000: uvm_test_top.env.cov [COV]   AGGREGATE         : 74.07%
+UVM_INFO coverage.sv(511) @ 73815000: uvm_test_top.env.cov [COV] ============================================
+UVM_WARNING coverage.sv(515) @ 73815000: uvm_test_top.env.cov [COV_WARN] Coverage below 80% target (got 74.07%)
+UVM_INFO scoreboard.sv(296) @ 73815000: uvm_test_top.env.sb [SB_SUMMARY] === Simulation Complete ===
+UVM_INFO scoreboard.sv(300) @ 73815000: uvm_test_top.env.sb [SB_SUMMARY] Total TX: 60 | Violations: 2
+UVM_ERROR scoreboard.sv(305) @ 73815000: uvm_test_top.env.sb [SB_SUMMARY] *** FAIL ***
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_report_server.svh(851) @ 73815000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  520
+UVM_WARNING :    1
+UVM_ERROR :    3
+UVM_FATAL :    0
+** Report counts by id
+[ACE_ERR]     1
+[ACE_STATE]    60
+[COV]    16
+[COV_WARN]     1
+[MOESI_ERR]     1
+[MOESI_STATE]    60
+[RNTST]     1
+[SB_CFG]     2
+[SB_FLOW]   120
+[SB_SUMMARY]     3
+[SEQ]    33
+[TEST]    31
+[TEST_DONE]     1
+[TX]   193
+[UVM/RELNOTES]     1
+
+Simulation complete via $finish(1) at time 73815 NS + 68
+/xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh:543     $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_bus_op" will be generated for covergroup instance "cg_bus_op" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 50.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_moesi_state" will be generated for covergroup instance "cg_moesi_state" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 69.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_ace_state" will be generated for covergroup instance "cg_ace_state" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 97.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_moesi_trans" will be generated for covergroup instance "cg_moesi_trans" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 127.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_ace_trans" will be generated for covergroup instance "cg_ace_trans" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 151.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_snoop" will be generated for covergroup instance "cg_snoop" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 174.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_supply" will be generated for covergroup instance "cg_supply" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 198.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_shared" will be generated for covergroup instance "cg_shared" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 217.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_cross_op_addr" will be generated for covergroup instance "cg_cross_op_addr" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 235.
+xmsim: *W,CGDEFN: Default name "worklib.uvm_pkg::.cg_cross_proto" will be generated for covergroup instance "cg_cross_proto" as the name of the covergroup instance is not specified explicitly: ./coverage.sv, 257.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_top(tb_top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_292aef88_72fab42a.ucm
+  data               :  ./cov_work/scope/test/icc_292aef88_72fab42a.ucd
+TOOL:	xrun	25.03-s001: Exiting on Jul 01, 2026 at 14:02:18 EDT  (total: 00:00:12)

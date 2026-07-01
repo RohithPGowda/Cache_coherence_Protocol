@@ -1,0 +1,1 @@
+  CREATE_STREAM @100000 {NAME:s T:Transactions SCOPE:uvm_test_top.env.agent.sqr STREAM:2946}
